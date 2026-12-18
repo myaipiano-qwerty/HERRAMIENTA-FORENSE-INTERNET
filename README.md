@@ -51,6 +51,7 @@ Estamos en una fase inicial de definición, investigación y diseño. Aún no ex
 - [Hoja de ruta](ROADMAP.md)
 - [Privacidad y garantías](PRIVACIDAD-Y-GARANTIAS.md)
 - [Filosofía de colaboración](PHILOSOPHY.md)
+- [Carta ética de acceso, distribución y financiación](CARTA-ETICA-ACCESO-DISTRIBUCION-FINANCIACION.md)
 - [Historial de cambios](CHANGELOG.md)
 
 ## Transparencia sobre la contribución
