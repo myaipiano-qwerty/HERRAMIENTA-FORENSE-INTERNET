@@ -51,7 +51,9 @@ Estamos en una fase inicial de definición, investigación y diseño. Aún no ex
 - [Hoja de ruta](ROADMAP.md)
 - [Privacidad y garantías](PRIVACIDAD-Y-GARANTIAS.md)
 - [Filosofía de colaboración](PHILOSOPHY.md)
-- [Carta ética de acceso, distribución y financiación](CARTA-ETICA-ACCESO-DISTRIBUCION-FINANCIACION.md)
+- [Carta ética de acceso, distribución y financiación — Español](CARTA-ETICA-ACCESO-DISTRIBUCION-FINANCIACION.md)
+- [Ethical Charter — English](ETHICAL-CHARTER-ACCESS-DISTRIBUTION-FUNDING-EN.md)
+- [倫理憲章 — 日本語](倫理的アクセス・配布・資金調達憲章-JA.md)
 - [Historial de cambios](CHANGELOG.md)
 
 ## Transparencia sobre la contribución
