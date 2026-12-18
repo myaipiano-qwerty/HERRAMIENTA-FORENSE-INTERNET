@@ -38,3 +38,11 @@ Los sistemas automatizados pueden equivocarse. La herramienta deberá mostrar l�
 Antes de tratar datos personales en un servicio operativo, será necesario evaluar las obligaciones legales aplicables, incluidas las relativas a protección de datos, derechos de imagen, propiedad intelectual, seguridad y condiciones de las fuentes consultadas.
 
 Este documento es una orientación de diseño, no una política de privacidad definitiva ni asesoramiento jurídico.
+
+## Página central y descargas públicas
+
+La página central y las páginas oficiales de descarga deberán aplicar los compromisos de la [Carta ética de acceso, distribución y financiación](CARTA-ETICA-ACCESO-DISTRIBUCION-FINANCIACION.md): acceso gratuito y directo, ausencia de publicidad, ventanas emergentes y rastreadores, minimización de datos, comunicaciones HTTPS e información verificable sobre las descargas.
+
+La intención de diseño es no utilizar cookies. Si alguna función estrictamente necesaria llegara a requerir almacenamiento técnico, su finalidad deberá explicarse y limitarse a lo imprescindible. No se utilizarán cookies ni tecnologías equivalentes para seguimiento comercial.
+
+Estos son compromisos de diseño pendientes de implementación y verificación; no se afirma que exista ya una página operativa ni que estas garantías técnicas estén actualmente desplegadas.
