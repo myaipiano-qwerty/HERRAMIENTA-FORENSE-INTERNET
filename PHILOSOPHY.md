@@ -28,8 +28,10 @@ Reconocemos tanto los derechos de las personas sobre sus elementos personales co
 
 El proyecto está en construcción. Sus ideas, métodos y herramientas deberán poder someterse a revisión, crítica y mejora. La transparencia sobre lo que funciona, lo que está pendiente y lo que no sabemos es parte esencial de esta filosofía.
 
-## Acceso gratuito y financiación transparente
+## Acceso gratuito, desarrollo libre y diversidad de modelos
 
-La colaboración abierta debe acompañarse de un acceso gratuito, visible y directo a las versiones oficiales. El proyecto establecerá una página central de referencia e invitará a las distribuciones públicas del ecosistema a enlazarla de forma destacada. Las aportaciones económicas serán voluntarias y transparentes, y no serán requisito para acceder a la versión oficial gratuita.
+Nuestra filosofía prioriza el Software Libre, la libre aportación, la colaboración y el acceso gratuito. Reconocemos que pueden existir desarrollos públicos con código cerrado y modelos de negocio diferentes. Sin embargo, para formar parte del ecosistema promovido por el proyecto, esos desarrollos deberán disponer de una versión gratuita, localizable desde la WEB LIMPIA CENTRAL.
 
-Esta orientación ética no pretende restringir las libertades que conceda la licencia de Software Libre u Open Source que se adopte. Las condiciones jurídicas de redistribución se regirán por esa licencia; las expectativas comunitarias adicionales se expresarán como compromisos éticos o acuerdos separados.
+Apoyamos la financiación y monetización cuando se destinan a sostener el desarrollo y se explican con transparencia. No forman parte de nuestra filosofía los modelos que condicionan todo acceso a un pago, una suscripción obligatoria o una aportación económica.
+
+La centralización propuesta es de información y acceso, no de propiedad ni de control sobre iniciativas independientes. Cada desarrollo deberá identificarse según su licencia real. Esta filosofía no sustituye las licencias ni crea por sí sola obligaciones jurídicas para terceros; los requisitos de participación deberán articularse mediante mecanismos válidos y revisarse jurídicamente.
