@@ -1,87 +1,90 @@
-# Ethical Charter for Access, Distribution and Funding
+# INTERNET FORENSIC TOOL — Ethical Charter for Free Access, Free Development and Sustainability
 
-**Status: ethical and organizational principle proposed for the project.**  
-**This charter does not by itself replace or amend the software licence adopted by the project.**
+**Status: the project's ethical and organizational commitment.**  
+**This charter does not replace a software licence or, by itself, create legally binding obligations for third parties.**
 
-## 1. Open and free access
+## 1. Our philosophy
 
-The project commits to making its official versions freely available and maintaining a public reference point where anyone can find official downloads, source code, licences, documentation and available verification information.
+The project is guided by Free Software, collaboration, the free contribution of knowledge and shared development. We aim to support people's ability to use, study, share and improve software where its licences permit.
 
-Free access will not depend on donations, sponsorships, support purchases or anyone's financial means. The latest official version will not be reserved for people who make financial contributions.
+The funding and monetization we support are intended to sustain, maintain and improve development. Payment should not become a barrier to accessing a free version.
 
-## 2. A central, visible and direct reference page
+## 2. Free access, including for closed-source developments
 
-The project will establish a central reference page for free access. Its primary purpose will be to make official versions and related public distributions easy to find, without unnecessary barriers.
+Our commitment to free access is not limited to developments whose source code is open.
 
-We want everyone to be able to find it immediately. We therefore expressly invite developers, groups and distributions participating publicly in the project's ecosystem to include a direct, prominent, visible and easily accessible link to that central reference on their own websites.
+We recognize that initiatives, contributors, companies and sponsors may develop software with closed source code or under different business models. Even where the code and certain components remain closed, our philosophy requires public developments participating in the ecosystem promoted by the project to make a free-of-charge version available.
 
-That link should not be hidden among secondary links, advertising, sponsorships or commercial content. The central reference page will not be a sponsors' advertising page: it will clearly indicate where free access is available.
+That free version must be discoverable through the CLEAN CENTRAL WEBSITE, and downloading or accessing it must not depend on payment, a mandatory subscription or a financial contribution. Where several editions exist, their differences and conditions must be clearly explained.
 
-Each developer, group or distribution may create and maintain its own website, with freedom to organize and design it. The central page is not intended to replace those websites or control how they are presented.
+A free-of-charge version does not automatically make its source code free/libre, open, modifiable or redistributable. Each development must be accurately identified according to its actual licence and terms.
 
-Strictly private developments will not need to centralize their pages or downloads. The central-reference proposal is intended for public presence and distribution within the project's ecosystem.
+## 3. CLEAN CENTRAL WEBSITE: information and access
 
-This invitation is an ethical commitment and an expectation of collaboration. It is not presented as an additional condition of an Open Source licence or as a legal restriction on the freedoms granted by that licence.
+The project will promote a central website as a shared reference point for locating:
 
-## 3. Voluntary and transparent funding
+- Official versions and their free downloads.
+- Public developments connected to the ecosystem, including closed-source developments, provided they offer the free version described in this charter.
+- The origin, responsible person or development team, status and available documentation.
+- The licence and terms of use for each development.
+- Ways to contribute, provide funding or obtain services, clearly separated from free access.
 
-The project welcomes and encourages legitimate forms of support that contribute to its continuity and development, including:
+Developers, groups, distributors and sponsors participating publicly in this ecosystem are expected to display a stable, direct, visible and prominent link to the CLEAN CENTRAL WEBSITE. It must not be hidden among advertising, sponsorship messages, promotions or secondary links.
+
+The central website will coordinate information and facilitate access; it does not seek to appropriate developments or control the ownership, authorship or management of independent initiatives. Each participant may maintain its own website and distribution channels while respecting the free-access and central-visibility commitment set out here.
+
+## 4. Funding and monetization for development
+
+We support different legitimate and transparent ways of sustaining the work, including:
 
 - Voluntary donations.
-- Grants.
-- Transparent sponsorships.
-- Financial contributions from individuals or organizations.
-- Voluntary purchases made to support development.
-- Professional services or commissioned work, clearly identified as such.
+- Grants and other funding.
+- Clearly identified sponsorships.
+- Contributions from individuals, organizations or companies.
+- Voluntary support purchases.
+- Professional services, support, training and commissioned development.
+- Commercial or business models compatible with the availability of a free version.
 
-When a contribution is intended for a particular developer, group or distribution, the recipient and purpose should be stated. The central page may help people find these support channels without confusing them with free access.
+Funding should contribute to development, maintenance, research, testing, documentation, security, accessibility and infrastructure.
 
-A voluntary support purchase will never be required to download, use or update the free official version. Before any payment, it must be made clear what is being paid for and who receives the money. No one should be led to believe that a payment purchases another person's authorship or rights that the buyer does not acquire.
+Before any payment, it must be clear what is being offered, who receives the money and what it is intended to support. Voluntary contributions must not be required to download, use or update the promised free version.
 
-## 4. Position on commercialization
+Professional services, specialist support, training, custom adaptations and other additional services may carry a charge, provided they are clearly distinguished from the free version.
 
-The project's purpose is not to sell access to the software or turn the official tool into a product whose use depends on payment. Our priority is free access, collaboration and transparent funding for development.
+## 5. What falls outside our philosophy
 
-This position expresses the project's ethics and economic direction. At the same time, if the project adopts a licence recognized as Open Source or Free Software, we will respect the freedoms granted by that licence, including commercial redistribution where its terms do not allow it to be excluded.
+Models that make all access to a development conditional on payment, a mandatory subscription or a financial contribution do not form part of our philosophy of free access and free contribution.
 
-Accordingly, this charter does not declare third-party sales unlawful when the applicable licence permits them. The project may state that promoting such sales is not its own purpose and clearly distinguish its free official versions from independent distributions.
+Such models may exist as independent initiatives, but they must not be presented as complying with this shared commitment or included in the central directory of participating developments unless they provide the required free version.
 
-## 5. A clean, secure and accessible website
+This does not seek to prevent other business models from existing. It defines the principles that initiatives must meet if they wish to participate in this shared ecosystem.
 
-The central page and official download pages must respect visitors. We commit to designing them according to these principles:
+## 6. Clean website, privacy and accessibility
 
-- No advertising or pop-up windows.
+The CLEAN CENTRAL WEBSITE and access pages must be designed to respect visitors:
+
+- No intrusive advertising or pop-up windows.
 - No trackers or unnecessary cookies.
-- No commercial pressure tactics, artificial obstacles or needless steps to download.
-- No collection or transfer of data unrelated to the service's purpose.
-- Connections protected by HTTPS.
-- Clear information about versions, licences, provenance and changes.
-- Download-integrity verification, such as checksums and, where feasible, digital signatures.
-- An accessible, understandable presentation that works across devices and assistive technologies.
+- No artificial obstacles, commercial pressure or needless steps to reach free downloads.
+- HTTPS connections.
+- Clear information about versions, responsible parties, provenance, licences and terms.
+- Checksums and, where feasible, digital signatures to verify downloads.
+- Accessible and understandable presentation across devices and assistive technologies.
 
-The design intention is not to use cookies. If a strictly necessary function ever requires technical storage, its purpose will be explained and it will be limited to what is essential. Tracking technologies will never be used to turn visits into commercial profiles.
+The design intention is not to use cookies. If a strictly necessary function requires technical storage, its purpose will be explained and it will be limited to what is essential.
 
-## 6. Freedom to develop and respect for licences
+These are design commitments awaiting implementation and verification; they must not be understood as features already deployed.
 
-Developers and groups may create their own distributions, adaptations and websites in accordance with the applicable licence and copyright holders' rights.
+## 7. Licences, rights and legal limits
 
-The central page and this charter express the project's ethical identity, but do not replace the licence terms. Community expectations that go beyond those terms will be presented, as appropriate and subject to legal review, as voluntary commitments, separate agreements or criteria for recognition as an official distribution.
+This charter expresses the project's ethical and organizational philosophy. It does not replace software licences or override the rights they grant.
 
-The project's visual identity and name may be governed by a separate trademark policy, without confusing that protection with restrictions on the freedoms relating to the code.
+Free Software and Open Source licences permit certain commercial uses and redistribution under their respective terms. Therefore, any requirement intended for independent developments — including the provision of a free version or a link to the central website — must be established through a legally valid mechanism, such as voluntary adherence, separate agreements, participation terms or criteria for inclusion in the central directory, subject to legal review.
 
-## 7. Commitment to transparency
+The licence for each project and contribution remains to be expressly selected and published. Until then, do not assume that code may be reused, modified or redistributed.
 
-Visitors must be able to clearly distinguish:
+## 8. Independence and collaboration
 
-- The project's official versions.
-- Independent distributions.
-- The source code and applicable licence.
-- Voluntary financial contributions and their recipients.
-- Services that may have a cost and what they include.
-- Available features and those still under development.
+INTERNET FORENSIC TOOL retains its own goals, architecture, schedule and decisions. It shares this general philosophy with the other project, while both maintain independent repositories and development.
 
-Free access, security, privacy and accessibility will not be advertising claims: they will be criteria guiding the project's decisions and evolution.
-
----
-
-**Core principle:** no one should have to pay to access the free official version. Anyone who wishes to support development financially may do so knowingly, freely and transparently.
+**Public collaboration principle: TODA AYUDA ES POCA.**
