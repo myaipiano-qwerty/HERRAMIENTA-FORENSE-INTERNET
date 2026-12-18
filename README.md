@@ -39,6 +39,18 @@ El proyecto nace con vocación abierta. Son bienvenidas las aportaciones técnic
 
 Consulta [CONTRIBUTING.md](CONTRIBUTING.md) para participar.
 
+## Filosofía de acceso y desarrollo
+
+Nuestra filosofía prioriza el Software Libre, la libre aportación, la colaboración y el acceso gratuito. También reconoce que pueden existir desarrollos públicos con código cerrado o modelos de negocio distintos: si participan en el ecosistema promovido por el proyecto, deberán disponer de una versión gratuita localizable desde la WEB LIMPIA CENTRAL.
+
+La monetización que apoyamos debe sostener el desarrollo y ser transparente; no debe convertir el pago en condición para acceder a la versión gratuita. Una versión gratuita no convierte por sí sola el código cerrado en Software Libre ni concede derechos de modificación o redistribución.
+
+La carta ética desarrolla estos principios en tres idiomas:
+
+- [Carta ética — Español](CARTA-ETICA-ACCESO-DISTRIBUCION-FINANCIACION.md)
+- [Ethical Charter — English](ETHICAL-CHARTER-ACCESS-DISTRIBUTION-FUNDING-EN.md)
+- [倫理憲章 — 日本語](倫理的アクセス・配布・資金調達憲章-JA.md)
+
 ## Estado del proyecto
 
 Estamos en una fase inicial de definición, investigación y diseño. Aún no existe una aplicación funcional publicada. Los documentos describen objetivos y líneas de trabajo que deberán validarse mediante investigación, prototipos y revisión comunitaria.
