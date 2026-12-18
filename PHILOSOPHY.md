@@ -27,3 +27,9 @@ Reconocemos tanto los derechos de las personas sobre sus elementos personales co
 ## Evolución colectiva
 
 El proyecto está en construcción. Sus ideas, métodos y herramientas deberán poder someterse a revisión, crítica y mejora. La transparencia sobre lo que funciona, lo que está pendiente y lo que no sabemos es parte esencial de esta filosofía.
+
+## Acceso gratuito y financiación transparente
+
+La colaboración abierta debe acompañarse de un acceso gratuito, visible y directo a las versiones oficiales. El proyecto establecerá una página central de referencia e invitará a las distribuciones públicas del ecosistema a enlazarla de forma destacada. Las aportaciones económicas serán voluntarias y transparentes, y no serán requisito para acceder a la versión oficial gratuita.
+
+Esta orientación ética no pretende restringir las libertades que conceda la licencia de Software Libre u Open Source que se adopte. Las condiciones jurídicas de redistribución se regirán por esa licencia; las expectativas comunitarias adicionales se expresarán como compromisos éticos o acuerdos separados.
