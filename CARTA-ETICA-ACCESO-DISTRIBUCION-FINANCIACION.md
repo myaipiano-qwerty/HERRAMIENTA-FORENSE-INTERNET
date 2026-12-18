@@ -1,87 +1,90 @@
-# Carta ética de acceso, distribución y financiación
+# HERRAMIENTA FORENSE EN INTERNET — Carta ética de acceso gratuito, desarrollo libre y sostenibilidad
 
-**Estado: principio ético y organizativo propuesto para el proyecto.**  
-**No sustituye ni modifica por sí misma la licencia de software que se adopte.**
+**Estado: compromiso ético y organizativo del proyecto.**  
+**Esta carta no sustituye una licencia ni crea por sí sola obligaciones jurídicas para terceros.**
 
-## 1. Acceso abierto y gratuito
+## 1. Nuestra filosofía
 
-El proyecto se compromete a ofrecer gratuitamente las versiones oficiales de la herramienta y a mantener un punto público desde el que cualquier persona pueda localizar las descargas, el código fuente, las licencias, la documentación y la información de verificación disponibles.
+El proyecto se orienta al Software Libre, la colaboración, la libre aportación de conocimiento y el desarrollo compartido. Queremos favorecer que las personas puedan utilizar, estudiar, compartir y mejorar los programas cuando sus licencias lo permitan.
 
-La gratuidad del acceso no dependerá de donaciones, patrocinios, compras de apoyo ni de la capacidad económica de cada persona. No se reservará la versión oficial más reciente a quienes realicen aportaciones económicas.
+La financiación y monetización que apoyamos tienen como finalidad sostener, mantener y mejorar los desarrollos. El pago no debe convertirse en una barrera para acceder a una versión gratuita.
 
-## 2. Una página central, visible y directa
+## 2. Acceso gratuito, también para desarrollos de código cerrado
 
-El proyecto establecerá una página central de referencia para el acceso gratuito. Su función principal será facilitar, sin obstáculos innecesarios, la localización de las versiones oficiales y de las distribuciones públicas relacionadas.
+Nuestro compromiso de acceso gratuito no se limita a los desarrollos cuyo código sea abierto.
 
-Queremos que cualquier persona pueda encontrarla de forma inmediata. Por ello, invitamos expresamente a los desarrolladores, grupos y distribuciones que participen públicamente en el ecosistema del proyecto a incluir en sus propias páginas un enlace directo, destacado, visible y de fácil acceso a esa referencia central.
+Reconocemos que pueden existir iniciativas, colaboradores, empresas y benefactores que desarrollen software con código cerrado o bajo modelos de negocio diferentes. Aunque el código y determinados componentes permanezcan cerrados, nuestra filosofía exige que los desarrollos públicos que se integren en el ecosistema promovido por el proyecto dispongan de una versión de acceso gratuito.
 
-Ese enlace no deberá quedar escondido entre enlaces secundarios, publicidad, patrocinios o contenidos comerciales. La referencia central no será un anuncio de patrocinadores: será una indicación clara de dónde se encuentra el acceso gratuito.
+Esa versión gratuita deberá poder localizarse desde la WEB LIMPIA CENTRAL, sin que la descarga o el acceso a ella dependan de un pago, una suscripción o una aportación económica. Cuando existan varias ediciones, se explicarán claramente sus diferencias y las condiciones de cada una.
 
-Cada desarrollador, grupo o distribución podrá crear y mantener su propia página, con libertad para organizarla y diseñarla. La página central no pretende sustituir esas páginas ni controlar su presentación.
+La gratuidad de una versión no significa que su código sea libre, abierto, modificable o redistribuible. Cada desarrollo deberá identificarse con precisión según su licencia y sus condiciones reales.
 
-Los desarrollos estrictamente privados no necesitarán centralizar sus páginas ni sus descargas. La propuesta de referencia central está dirigida a la presencia y distribución públicas dentro del ecosistema del proyecto.
+## 3. WEB LIMPIA CENTRAL: información y acceso
 
-Esta invitación constituye un compromiso ético y una expectativa de colaboración. No se presenta como una condición añadida a una licencia Open Source ni como una restricción jurídica sobre las libertades que dicha licencia conceda.
+El proyecto promoverá una web central como punto común de referencia para localizar:
 
-## 3. Financiación voluntaria y transparente
+- Las versiones oficiales y sus descargas gratuitas.
+- Los desarrollos públicos vinculados al ecosistema, incluidos los que tengan código cerrado, siempre que dispongan de la versión gratuita descrita en esta carta.
+- El origen, responsable o equipo desarrollador, estado y documentación disponible.
+- La licencia y las condiciones de uso de cada desarrollo.
+- Las vías de colaboración, financiación y servicios, claramente separadas del acceso gratuito.
 
-El proyecto acepta y promueve formas legítimas de apoyo que contribuyan a su continuidad y desarrollo, entre ellas:
+Los desarrolladores, grupos, distribuidores y benefactores que participen públicamente en este ecosistema deberán mostrar un enlace estable, directo, visible y destacado hacia la WEB LIMPIA CENTRAL. No deberá quedar oculto entre publicidad, patrocinios, promociones o enlaces secundarios.
+
+La web central coordinará la información y facilitará el acceso; no pretende apropiarse de los desarrollos ni controlar la propiedad, la autoría o la gestión de iniciativas independientes. Cada participante podrá mantener su propia web y sus propios canales de distribución, respetando el compromiso de acceso gratuito y visibilidad central aquí descrito.
+
+## 4. Financiación y monetización para el desarrollo
+
+Apoyamos distintas vías legítimas y transparentes para sostener el trabajo, entre ellas:
 
 - Donaciones voluntarias.
-- Subvenciones.
-- Patrocinios transparentes.
-- Aportaciones económicas de particulares o entidades.
-- Compras voluntarias de apoyo al desarrollo.
-- Servicios profesionales o trabajos encargados, identificados de forma clara.
+- Subvenciones y ayudas.
+- Patrocinios identificados.
+- Aportaciones de particulares, entidades o empresas.
+- Compras voluntarias de apoyo.
+- Servicios profesionales, soporte, formación y desarrollos encargados.
+- Modelos comerciales o empresariales compatibles con la disponibilidad de una versión gratuita.
 
-Cuando una aportación se destine a un desarrollador, grupo o distribución determinados, deberá indicarse quién la recibe y cuál es su finalidad. La página central podrá facilitar la localización de esas vías de apoyo sin confundirlas con el acceso gratuito.
+La financiación debe contribuir al desarrollo, mantenimiento, investigación, pruebas, documentación, seguridad, accesibilidad e infraestructura.
 
-Una compra voluntaria de apoyo no será requisito para descargar, utilizar o actualizar la versión oficial gratuita. Antes de cualquier pago se explicará claramente qué se está pagando y a quién se destina el importe. No se dará a entender que el pago compra la autoría de otras personas ni derechos que el comprador no adquiere.
+Antes de cualquier pago se explicará qué se ofrece, quién recibe el importe y cuál es su finalidad. Las aportaciones voluntarias no serán requisito para descargar, utilizar o actualizar la versión gratuita comprometida.
 
-## 4. Posición frente a la comercialización
+Los servicios profesionales, el soporte especializado, la formación, las adaptaciones a medida u otras prestaciones adicionales podrán tener un coste, siempre que se distingan claramente de la versión gratuita.
 
-La finalidad del proyecto no es vender el acceso al software ni convertir la herramienta oficial en un producto cuyo uso dependa de un pago. Nuestra prioridad es el acceso gratuito, la colaboración y la financiación transparente del desarrollo.
+## 5. Qué queda fuera de nuestra filosofía
 
-Esta posición expresa la ética y la orientación económica del proyecto. Al mismo tiempo, si se adopta una licencia reconocida como Open Source o Software Libre, respetaremos las libertades que esa licencia concede, incluidas las posibilidades de redistribución comercial que no puedan excluirse mediante sus términos.
+Los modelos que condicionen todo acceso al desarrollo a un pago, una suscripción obligatoria o una aportación económica no forman parte de nuestra filosofía de acceso gratuito y libre aportación.
 
-Por tanto, esta carta no declara ilegal la venta por terceros cuando la licencia aplicable la permita. El proyecto puede manifestar que no la promueve como finalidad propia y distinguir claramente sus versiones oficiales gratuitas de las distribuciones independientes.
+Podrán existir como iniciativas independientes, pero no deberán presentarse como conformes con este compromiso común ni incorporarse al directorio central de desarrollos adheridos mientras no ofrezcan la versión gratuita exigida.
 
-## 5. Una web limpia, segura y accesible
+Esto no pretende impedir que existan otros modelos de negocio: define los principios que deben cumplir las iniciativas que quieran formar parte de este ecosistema común.
 
-La página central y las páginas oficiales de descarga deberán respetar a sus visitantes. Nos comprometemos a diseñarlas con estos criterios:
+## 6. Web limpia, privacidad y accesibilidad
 
-- Sin publicidad ni ventanas emergentes.
+La WEB LIMPIA CENTRAL y las páginas de acceso deberán diseñarse para respetar a sus visitantes:
+
+- Sin publicidad intrusiva ni ventanas emergentes.
 - Sin rastreadores ni cookies innecesarias.
-- Sin mecanismos de presión comercial, obstáculos artificiales o pasos superfluos para descargar.
-- Sin recopilación o cesión de datos ajena a la finalidad del servicio.
-- Con comunicaciones protegidas mediante HTTPS.
-- Con información clara sobre versiones, licencias, procedencia y cambios.
-- Con mecanismos de verificación de integridad de las descargas, como sumas de comprobación y, cuando sea viable, firmas digitales.
-- Con una presentación accesible, comprensible y utilizable desde distintos dispositivos y tecnologías de asistencia.
+- Sin obstáculos artificiales, presión comercial o pasos superfluos para acceder a las descargas gratuitas.
+- Con conexiones HTTPS.
+- Con información clara sobre versiones, responsables, procedencia, licencias y condiciones.
+- Con sumas de comprobación y, cuando sea viable, firmas digitales para verificar las descargas.
+- Con una presentación accesible y comprensible desde distintos dispositivos y tecnologías de asistencia.
 
-La intención de diseño será no utilizar cookies. Si una función estrictamente necesaria llegara a requerir algún almacenamiento técnico, se explicará su finalidad y se limitará a lo imprescindible. Nunca se utilizarán tecnologías de seguimiento para convertir la visita en un perfil comercial.
+La intención de diseño será no utilizar cookies. Si una función estrictamente necesaria requiriera almacenamiento técnico, se explicará su finalidad y se limitará a lo imprescindible.
 
-## 6. Libertad de desarrollo y respeto a las licencias
+Estos puntos son compromisos de diseño pendientes de implementación y verificación; no deben interpretarse como funciones ya desplegadas.
 
-Los desarrolladores y grupos podrán crear sus propias distribuciones, adaptaciones y páginas, de acuerdo con la licencia aplicable y los derechos de autor correspondientes.
+## 7. Licencias, derechos y límites jurídicos
 
-La página central y esta carta expresan la identidad ética del proyecto, pero no sustituyen las condiciones de la licencia. Las expectativas comunitarias que excedan esas condiciones se presentarán como compromisos voluntarios, acuerdos separados o criterios para el reconocimiento de distribuciones oficiales, según corresponda y previa revisión jurídica.
+Esta carta expresa la filosofía ética y organizativa del proyecto. No reemplaza las licencias de software ni puede anular los derechos que estas concedan.
 
-La identidad visual y el nombre del proyecto podrán regularse mediante una política de marcas independiente, sin confundir esa protección con una limitación de las libertades sobre el código.
+El Software Libre y el Open Source permiten, bajo sus respectivas licencias, determinados usos y redistribuciones comerciales. Por ello, cualquier condición que se quiera exigir a desarrollos independientes —incluida la obligación de ofrecer una versión gratuita o enlazar con la web central— deberá articularse de forma jurídicamente válida: por ejemplo, mediante adhesión voluntaria, acuerdos separados, condiciones de participación o criterios para figurar en el directorio central, previa revisión jurídica.
 
-## 7. Compromiso de transparencia
+La licencia de cada proyecto y de cada contribución sigue pendiente de selección y publicación expresa. Hasta entonces, no se debe asumir que el código puede reutilizarse, modificarse o redistribuirse.
 
-La persona que visita la página deberá poder distinguir con claridad:
+## 8. Independencia y colaboración
 
-- Las versiones oficiales del proyecto.
-- Las distribuciones independientes.
-- El código fuente y la licencia aplicable.
-- Las aportaciones económicas voluntarias y sus destinatarios.
-- Los servicios que puedan tener un coste y qué incluyen.
-- Las funciones disponibles y las que continúan en desarrollo.
+HERRAMIENTA FORENSE EN INTERNET conserva sus propios objetivos, arquitectura, calendario y decisiones. Comparte esta filosofía general con el otro proyecto, pero ambos mantienen sus repositorios y desarrollos independientes.
 
-La gratuidad, la seguridad, la privacidad y la accesibilidad no serán reclamos publicitarios: serán criterios que deberán guiar las decisiones y la evolución del proyecto.
-
----
-
-**Principio esencial:** nadie debe necesitar pagar para acceder a la versión oficial gratuita. Quien quiera apoyar económicamente el desarrollo podrá hacerlo con conocimiento, libertad y transparencia.
+**Principio público de colaboración: TODA AYUDA ES POCA.**
